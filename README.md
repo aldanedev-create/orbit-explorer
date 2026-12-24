@@ -6,6 +6,42 @@ A browser-based React application: orbit a simplified ISS above Earth, click sta
 
 ---
 
+## Demo
+
+**[Try the live app](https://orbit-explorer-five.vercel.app/)**
+
+### Orbit and zoom around the station
+
+Drag to orbit and scroll to zoom above a textured Earth.
+
+![Orbit and zoom around the station](https://raw.githubusercontent.com/aldanedev-create/orbit-explorer/main/docs/gifs/orbit-and-zoom.gif)
+
+### Inspect the solar arrays
+
+Click a component to highlight it and read sourced NASA facts.
+
+![Inspect the solar arrays](https://raw.githubusercontent.com/aldanedev-create/orbit-explorer/main/docs/gifs/solar-arrays.gif)
+
+### Inspect the thermal radiators
+
+Each component has its own description and source link.
+
+![Inspect the thermal radiators](https://raw.githubusercontent.com/aldanedev-create/orbit-explorer/main/docs/gifs/thermal-radiators.gif)
+
+### Select a spacewalking astronaut
+
+Simulated EVA astronauts are clickable and clearly labelled as simulated.
+
+![Select a spacewalking astronaut](https://raw.githubusercontent.com/aldanedev-create/orbit-explorer/main/docs/gifs/eva-astronaut.gif)
+
+### Settings and progress
+
+Camera sensitivity, graphics quality, reduced motion and saved progress.
+
+![Settings and progress](https://raw.githubusercontent.com/aldanedev-create/orbit-explorer/main/docs/gifs/settings.gif)
+
+---
+
 ## What you can do
 
 **Exterior**
